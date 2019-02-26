@@ -8,7 +8,7 @@
 * Readme.pdf, Readme.md
 * main.cpp runner
 * testBus.h gtests for components
-* testComponents.h gtests for the bus/api
+* testComponents.h gtests for the busApi
 
 ### Build instructions:
 I used some constructs from C++14 standard.
@@ -19,6 +19,7 @@ Please use api documented in eventApi.h. More examples in testBus.h
 Minimal example:
 
 `# include "eventApi.h"`
+
 `const std :: string iFunctionName1 ( "email" ) ;`
 `std ::function< void ( std :: string )> executeMe = ([=]( std :: string s)`
 `-> void { std ::this_thread::sleep_for( std ::chrono::milliseconds( 100 ));`
