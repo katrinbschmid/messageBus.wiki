@@ -1,17 +1,6 @@
-Message bus: simple event framework 1
-Files: 1
-Build instructions: 1
-Running 1
-Assumptions and design decisions 2
-Important classes 2
-Storing events: 3
-Invoking an event: 3
-Canceling an event: 4
-Multithreading: 4
-TODOs/ More Features to add 4
-Message bus: simple event framework
-Goal : Decouple when a message or event is sent from when it is processed.
-Files:
+# Message bus: simple event framework
+## Goal : Decouple when a message or event is sent from when it is processed.
+### Files:
 ● eventApi.h Public api
 ● containerWrapper.h Incomplete attempt on wrapping stl thread safe
 ● eventFrameWork.h Implementation
@@ -21,11 +10,11 @@ Files:
 ● testBus.h gtests for components
 ● testComponents.h gtests for the bus/api
 
-Build instructions:
+### Build instructions:
 I used some constructs from C++14 standard.
 Also includes gtest libraries, no other external dependencies.
 
-Running
+### Running
 Please use api documented in eventApi.h. More examples in testBus.h
 Minimal example:
 # include "eventApi.h"
@@ -42,10 +31,10 @@ When a new eventCall is added to queue there is a signa for the thread to contin
 loop. This function exits when stop() is called. After stopping use reset() member function to enable the state
 for it to execute again.
 
-Important classes
+### Important classes
 
 
-Storing events:
+### Storing events:
 ● Callables are stored in a Event. Events are grouped in a Eventhandler
 ● EventCalls have an Eventhandler, Eventhandler can have multiple objects
 ● Each of them have states and setup Arguments are stored in their own container
