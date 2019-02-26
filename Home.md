@@ -1,14 +1,14 @@
 # Message bus: simple event framework
 ## Goal : Decouple when a message or event is sent from when it is processed.
 ### Files:
-● eventApi.h Public api
-● containerWrapper.h Incomplete attempt on wrapping stl thread safe
-● eventFrameWork.h Implementation
-● eventFramework.cpp Implementation
-● Readme.pdf, Readme.txt
-● main.cpp runner
-● testBus.h gtests for components
-● testComponents.h gtests for the bus/api
+* eventApi.h Public api
+* containerWrapper.h Incomplete attempt on wrapping stl thread safe
+* eventFrameWork.h Implementation
+* eventFramework.cpp Implementation
+* Readme.pdf, Readme.txt
+* main.cpp runner
+* testBus.h gtests for components
+* testComponents.h gtests for the bus/api
 
 ### Build instructions:
 I used some constructs from C++14 standard.
@@ -54,17 +54,17 @@ callback by the name are called in the order they are added.
 The EventCall saves the arguments for a call and will call the EventHandler who invokes the callsbacks on the
 Events.
 
-Canceling an event:
+### Canceling an event:
 The description is ambiguous and the example leaves room for interpretations. In real life that would need to
 be clarified before coding, here I am just gong simplest interpretation that makes sense to me in the context.
 Setting an invalid callback object disables that particular call in the EventHandler container by adding a
 “blocked” state. The callback will not be invoked while the state is set.
 
-Multithreading:
+### Multithreading:
 All standard library containers are not thread safe c14 I tried wrapping stl containers I am using.
 It's a can of worms as expected.
 
-TODOs/ More Features to add
+## TODOs/ More Features to add
 ● Logging, Docstrings, Getter setter, Move code out of the header
 ● Failure handling like Retry, timeouts, handling failed jobs, Keeping tasks around until they are finished
 ● Typing function/args, more reading on that for me
