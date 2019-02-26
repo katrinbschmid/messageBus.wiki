@@ -17,13 +17,15 @@ Also includes gtest libraries, no other external dependencies.
 ### Running
 Please use api documented in eventApi.h. More examples in testBus.h
 Minimal example:
-# include "eventApi.h"
-const std :: string iFunctionName1 ( "email" ) ;
-std ::function< void ( std :: string )> executeMe = ([=]( std :: string s)
--> void { std ::this_thread::sleep_for( std ::chrono::milliseconds( 100 ));
-std :: cout << "\nexecuteMeParam test2 " << s << std :: endl ; });
-add(iFunctionName1, executeMe);
-invoke(iFunctionName1);
+
+`# include "eventApi.h"`
+`const std :: string iFunctionName1 ( "email" ) ;`
+`std ::function< void ( std :: string )> executeMe = ([=]( std :: string s)`
+`-> void { std ::this_thread::sleep_for( std ::chrono::milliseconds( 100 ));`
+`std :: cout << "\nexecuteMeParam test2 " << s << std :: endl ; });`
+`add(iFunctionName1, executeMe);`
+`invoke(iFunctionName1);`
+
 For a lot of debug output it is possible to use m_verbose mode on the classes.
 Assumptions and design decisions
 The system has queue of callable objects storing lambda functions.
