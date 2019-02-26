@@ -5,7 +5,7 @@
 * containerWrapper.h Incomplete attempt on wrapping stl thread safe
 * eventFrameWork.h Implementation
 * eventFramework.cpp Implementation
-* Readme.pdf, Readme.txt
+* Readme.pdf, Readme.md
 * main.cpp runner
 * testBus.h gtests for components
 * testComponents.h gtests for the bus/api
@@ -67,8 +67,8 @@ All standard library containers are not thread safe c14 I tried wrapping stl con
 It's a can of worms as expected.
 
 ## TODOs/ More Features to add
-● Logging, Docstrings, Getter setter, Move code out of the header
-● Failure handling like Retry, timeouts, handling failed jobs, Keeping tasks around until they are finished
-● Typing function/args, more reading on that for me
-● Way more testing, bad cases
-● I also put type deduction and variadic templates on my reading list
+* Logging, Docstrings, Getter setter, Move code out of the header
+* Failure handling like Retry, timeouts, handling failed jobs, Keeping tasks around until they are finished
+* Typing function/args, more reading on that for me
+* Way more testing, bad cases
+* I also put type deduction and variadic templates on my reading list
