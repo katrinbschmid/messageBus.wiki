@@ -1,5 +1,5 @@
 # Message bus: simple event framework
-## Goal : Decouple when a message or event is sent from when it is processed.
+## Goal : Decouple when a message or event is sent from when it is processed
 ### Files:
 * eventApi.h Public api
 * containerWrapper.h Incomplete attempt on wrapping stl thread safe
