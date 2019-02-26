@@ -37,11 +37,11 @@ for it to execute again.
 
 
 ### Storing events:
-● Callables are stored in a Event. Events are grouped in a Eventhandler
-● EventCalls have an Eventhandler, Eventhandler can have multiple objects
-● Each of them have states and setup Arguments are stored in their own container
-● EventHandlers are stored in map for efficient access by string
-● Tries to store as much additional information for the callback as available.
+* Callables are stored in a Event. Events are grouped in a Eventhandler
+* EventCalls have an Eventhandler, Eventhandler can have multiple objects
+* Each of them have states and setup Arguments are stored in their own container
+* EventHandlers are stored in map for efficient access by string
+* Tries to store as much additional information for the callback as available.
 Because of limited Introspection
 ○ I think there may not be an easy way to avoid duplicates I just append all callbacks (even the
 invalid ones because of blocking, see below)
